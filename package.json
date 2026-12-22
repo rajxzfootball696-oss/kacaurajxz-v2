@@ -1,0 +1,30 @@
+{
+  "name": "kacaurajxz-v2",
+  "version": "2.0.0",
+  "description": "Skill analisis & replikasi gaya editing video pendek vertikal ala Kacaurus (kamera statis, hard cut mengikuti beat dialog, caption karaoke-chunk, watermark permanen, audio dialog-forward, cliffhanger Bersambung...).",
+  "main": "SKILL.md",
+  "files": [
+    "SKILL.md",
+    "README.md",
+    "UNIVERSAL_AI_GUIDE.md",
+    "NPM_PUBLISHING_GUIDE.md",
+    "LICENSE"
+  ],
+  "keywords": [
+    "ai-skill",
+    "claude-skill",
+    "video-editing",
+    "editing-style",
+    "tiktok",
+    "short-video",
+    "caption-style",
+    "kacaurajxz"
+  ],
+  "author": "kacaurajxz",
+  "license": "MIT",
+  "homepage": "https://www.npmjs.com/package/kacaurajxz-v2",
+  "repository": {
+    "type": "git",
+    "url": ""
+  }
+}
